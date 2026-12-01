@@ -1,0 +1,9 @@
+# 工具生成的分享包与截图，不纳入版本库
+.trae-html-share-packages/
+.screenshots/
+assets/
+
+# 系统 / 依赖
+node_modules/
+Thumbs.db
+.DS_Store
