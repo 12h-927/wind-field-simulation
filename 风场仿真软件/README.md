@@ -40,18 +40,6 @@
 
 双击项目根目录的 `index.html`，用 Chrome / Edge 打开即可。
 
-### 方式二：本地静态服务器（推荐）
-
-```bash
-# Python
-python -m http.server 8765 --directory .
-
-# 或 Node
-npx serve .
-```
-
-然后访问 <http://localhost:8765/>。
-
 > 首次放大到街道级别时，高清瓦片需要联网从高德地图服务加载；内嵌底图可离线使用。
 
 ### 环境要求
